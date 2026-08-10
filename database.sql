@@ -94,13 +94,13 @@ CREATE TABLE results (
 -- with PHP's password_hash()/password_verify(). CHANGE before real use.
 -- ---------------------------------------------------------------------
 INSERT INTO admins (admin_id, full_name, email, password) VALUES
-('ADM001', 'System Administrator', 'admin@kabopoly.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
+('ADM001', 'System Administrator', 'hussainisarigirin.auta.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
 
 INSERT INTO lecturers (lecturer_id, full_name, email, password) VALUES
-('LEC001', 'Engr. Musa Ibrahim', 'musa.ibrahim@kabopoly.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
+('LEC001', 'Engr. Yusif Alkhasim', 'yusif.alkhasim@kabopoly.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
 
 INSERT INTO students (student_id, full_name, department, level, email, password) VALUES
-('CST/24/001', 'Amina Yusuf', 'Computer Science and Technology', 'ND2', 'amina.yusuf@student.kabopoly.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
+('CST/24/001', 'Aminu Nura Aminu', 'Computer Science and Technology', 'ND2', 'aminu nura.aminu@student.kabopoly.edu.ng', '$2b$12$/o8tgan/FKq.fVfJWcqWC.JBsPO.LhrpFXetrMvDTh/bsErMsTEi.');
 
 INSERT INTO courses (course_code, course_title, credit_unit, lecturer_id) VALUES
 ('COM211', 'Web Programming I', 3, 'LEC001'),
